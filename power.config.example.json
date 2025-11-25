@@ -1,0 +1,12 @@
+{
+  "appId": "your-app-id-here",
+  "appDisplayName": "My First Code App",
+  "description": null,
+  "environmentId": "your-environment-id-here",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
